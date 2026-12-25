@@ -33,11 +33,11 @@
 <body>
 <main>
   <h1>Amortiq Privacy Policy</h1>
-  <p class="meta">Effective date: 5 December 2026</p>
+  <p class="meta">Effective date: 25 December 2026</p>
 
   <div class="summary">
     <p><strong>Short version.</strong> Amortiq has no accounts and no servers. The loan details you enter stay on
-    your device. We, the developer, never receive them. The app shows ads from Google AdMob, and Google collects some
+    your device unless you share, copy or back them up yourself. We, the developer, never receive them. The app shows ads from Google AdMob, and Google collects some
     device data to serve and measure those ads, as described below.</p>
   </div>
 
@@ -50,8 +50,9 @@
   tenure, start date, fees, rate changes and extra payments. The app also stores your settings, such as your currency
   and light or dark theme.</p>
   <ul>
-    <li>All of this is stored only in the app's private storage on your device.</li>
-    <li>It is never uploaded to us or to anyone else. We have no server and cannot see, recover or delete it for you.</li>
+    <li>All of this is stored in the app's private storage on your device. Copies exist elsewhere only if you make them,
+    as described under "Sharing" and "Backup files".</li>
+    <li>The app never uploads it to us or to anyone else. We have no server and cannot see, recover or delete it for you.</li>
     <li>The app does not ask for your name, email, phone number, bank login, contacts, location or photos.</li>
   </ul>
 
@@ -79,21 +80,40 @@
   your files) is your choice and is covered by that service's privacy policy.</p>
   <p>When you copy a schedule or comparison as CSV, it goes to your device's clipboard. Where you paste it is your choice.</p>
 
+  <h2>Backup files</h2>
+  <p>"Back Up Loans" saves your loans, rate changes and extra payments to a file in the place you choose. The app creates
+  this file only when you ask for it, and we never receive it.</p>
+  <ul>
+    <li><strong>The backup file is not encrypted.</strong> Anyone who can open it can read your loan details, so keep it
+    somewhere private.</li>
+    <li>If you save it to a cloud service such as Google Drive or iCloud Drive, that service stores it under its own
+    privacy policy.</li>
+    <li>"Restore Loans" reads the file you pick on your device and replaces the loans in the app with the ones in the
+    file.</li>
+  </ul>
+
   <h2>Reminders</h2>
   <p>EMI and extra-payment reminders are scheduled locally on your device and don't go through any server. They show
   the loan's name, and an extra-payment reminder also shows the planned payment amount, so this can appear on your lock
   screen. You can turn off or hide Amortiq notifications in your device settings.</p>
 
+  <h2>Store ratings</h2>
+  <p>The app may ask you to rate it, using Google Play's or the App Store's own rating prompt. Rating is optional. Google
+  or Apple handles what you submit under its own privacy policy, and a rating or review you post may be public. Your loan
+  details are not part of it. The app keeps a count and a date on your device to decide when to ask.</p>
+
   <h2>Data we collect</h2>
-  <p>We, the developer, collect no personal data. We use no analytics or crash-reporting service of our own. The only
-  third party that receives data from the app is Google, for ads, as described above. PDF reports are built entirely
+  <p>We, the developer, collect no personal data. We use no analytics or crash-reporting service of our own. Google
+  receives data for ads, as described above, and Google or Apple handles any store rating you give. PDF reports are built entirely
   on your device.</p>
   <div class="table-wrap">
   <table>
     <tr><th>Data</th><th>Where it goes</th><th>Why</th></tr>
-    <tr><td>Loan details and settings</td><td>Stays on your device</td><td>App features</td></tr>
+    <tr><td>Loan details and settings</td><td>Stays on your device, unless you share, copy or back it up</td><td>App features</td></tr>
+    <tr><td>Backup file (not encrypted)</td><td>The place you choose</td><td>Keeping or moving your loans</td></tr>
     <tr><td>Advertising ID, device info, IP address, ad interactions</td><td>Google AdMob</td>
         <td>Serving and measuring ads, fraud prevention</td></tr>
+    <tr><td>Rating or review, if you give one</td><td>Google Play or the App Store</td><td>Store ratings</td></tr>
   </table>
   </div>
 
@@ -101,12 +121,14 @@
   <p>Your loan database is encrypted on your device with AES-256 (SQLCipher). The encryption key is generated on your
   device and held in the device's secure keystore (Android Keystore / iOS Keychain), not inside the database file. It is
   also kept in the app's private storage, which other apps can't read, and modern Android and iOS devices encrypt this
-  storage when the device is locked. Use a screen lock to keep it protected, and keep your device's software up to date.</p>
+  storage when the device is locked. Use a screen lock to keep it protected, and keep your device's software up to date.
+  This encryption does not cover backup files, PDFs or CSV text you take out of the app.</p>
 
   <h2>Keeping and deleting your data</h2>
   <p>Your data stays on your device until you delete it. You can delete a loan in the app at any time. Uninstalling the
-  app deletes everything it stored. Your loan data is excluded from device and cloud backups, so it is not copied off
-  your device. For data held by Google, use Google's tools linked above.</p>
+  app deletes the data in its private storage. It does not delete backup files or PDFs you saved elsewhere, so delete
+  those yourself. The app's own storage is excluded from automatic device and cloud backups, so if you uninstall without
+  a backup file, your loans can't be recovered. For data held by Google, use Google's tools linked above.</p>
 
   <h2>Your rights</h2>
   <p>Depending on where you live (for example under the GDPR, UK GDPR, India's DPDP Act or California's CCPA), you may
