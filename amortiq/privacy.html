@@ -33,11 +33,11 @@
 <body>
 <main>
   <h1>Amortiq Privacy Policy</h1>
-  <p class="meta">Effective date: 25 December 2026</p>
+  <p class="meta">Effective date: 28 December 2026</p>
 
   <div class="summary">
     <p><strong>Short version.</strong> Amortiq has no accounts and no servers. The loan details you enter stay on
-    your device unless you share, copy or back them up yourself. We, the developer, never receive them. The app shows ads from Google AdMob, and Google collects some
+    your device unless you share, copy or back them up yourself. If you add your salary, it stays on your device too. We, the developer, never receive them. The app shows ads from Google AdMob, and Google collects some
     device data to serve and measure those ads, as described below.</p>
   </div>
 
@@ -49,6 +49,9 @@
   <p>To calculate EMIs, compare offers and track loans, you enter details such as a loan name, amount, interest rate,
   tenure, start date, fees, rate changes and extra payments. The app also stores your settings, such as your currency
   and light or dark theme.</p>
+  <p>The salary check is optional. If you use it, the app stores your monthly take-home salary and its currency, the
+  monthly total of any EMIs you pay outside the app, and the share of your salary you are willing to spend on EMIs. It
+  uses these only on your device, to show the EMI you have room for and to warn you when a loan goes over your limit.</p>
   <ul>
     <li>All of this is stored in the app's private storage on your device. Copies exist elsewhere only if you make them,
     as described under "Sharing" and "Backup files".</li>
@@ -65,7 +68,7 @@
     <li>device and app information such as model, OS version, language and app version,</li>
     <li>ad interactions, such as views and taps.</li>
   </ul>
-  <p>Your loan details are never shared with Google or any ad network.</p>
+  <p>Your loan and salary details are never shared with Google or any ad network.</p>
   <p>Google handles this data under its own policies:
   <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that
   use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
@@ -82,7 +85,7 @@
 
   <h2>Backup files</h2>
   <p>"Back Up Loans" saves your loans, rate changes and extra payments to a file in the place you choose. The app creates
-  this file only when you ask for it, and we never receive it.</p>
+  this file only when you ask for it, and we never receive it. Your salary details are not in the file.</p>
   <ul>
     <li><strong>The backup file is not encrypted.</strong> Anyone who can open it can read your loan details, so keep it
     somewhere private.</li>
@@ -110,6 +113,7 @@
   <table>
     <tr><th>Data</th><th>Where it goes</th><th>Why</th></tr>
     <tr><td>Loan details and settings</td><td>Stays on your device, unless you share, copy or back it up</td><td>App features</td></tr>
+    <tr><td>Salary, EMIs paid outside the app and your limit, if you add them</td><td>Stays on your device, and is not in backup files, PDFs or CSV text</td><td>Salary check</td></tr>
     <tr><td>Backup file (not encrypted)</td><td>The place you choose</td><td>Keeping or moving your loans</td></tr>
     <tr><td>Advertising ID, device info, IP address, ad interactions</td><td>Google AdMob</td>
         <td>Serving and measuring ads, fraud prevention</td></tr>
@@ -118,17 +122,19 @@
   </div>
 
   <h2>Security</h2>
-  <p>Your loan database is encrypted on your device with AES-256 (SQLCipher). The encryption key is generated on your
+  <p>The app's database, which holds your loans, salary details and settings, is encrypted on your device with AES-256 (SQLCipher). The encryption key is generated on your
   device and held in the device's secure keystore (Android Keystore / iOS Keychain), not inside the database file. It is
   also kept in the app's private storage, which other apps can't read, and modern Android and iOS devices encrypt this
   storage when the device is locked. Use a screen lock to keep it protected, and keep your device's software up to date.
   This encryption does not cover backup files, PDFs or CSV text you take out of the app.</p>
 
   <h2>Keeping and deleting your data</h2>
-  <p>Your data stays on your device until you delete it. You can delete a loan in the app at any time. Uninstalling the
+  <p>Your data stays on your device until you delete it. You can delete a loan in the app at any time, and
+  "Remove my salary" on the salary screen deletes your salary details. Uninstalling the
   app deletes the data in its private storage. It does not delete backup files or PDFs you saved elsewhere, so delete
   those yourself. The app's own storage is excluded from automatic device and cloud backups, so if you uninstall without
-  a backup file, your loans can't be recovered. For data held by Google, use Google's tools linked above.</p>
+  a backup file, your loans can't be recovered. Salary details can't be recovered after
+  uninstalling, because backup files don't include them. For data held by Google, use Google's tools linked above.</p>
 
   <h2>Your rights</h2>
   <p>Depending on where you live (for example under the GDPR, UK GDPR, India's DPDP Act or California's CCPA), you may
